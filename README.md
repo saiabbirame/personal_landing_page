@@ -11,3 +11,8 @@ This is my landing page built with **React and TypeScript** for my Web Dev Envir
 ---
 ## Learning Journal
 I have written my **learning journal** as required in the instructions. The journal is saved inside the Word document located in the project folder.
+
+---
+## GitHub Repository
+You can view the project folder on GitHub:
+https://github.com/saiabbirame/personal_landing_page.git
